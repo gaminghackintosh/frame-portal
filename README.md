@@ -2,7 +2,7 @@
     <img align="center" src="./static/150px-Svelte_Logo.png" style="width:150px" alt="logo"/>
 </p>
 
-# frame-portal
+# frame-portal.js.org
 
 Move a live Svelte 5 component across same-origin iframe seams.
 

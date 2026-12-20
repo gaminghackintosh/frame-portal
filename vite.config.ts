@@ -13,7 +13,7 @@ export default defineConfig({
       adapter: adapter({ fallback: "404.html" }),
       paths: {
         base: basePath as "" | `/${string}`,
-        origin: "https://gaminghackintosh.github.io",
+        origin: "https://frame-portal.js.org",
       },
     }),
   ],

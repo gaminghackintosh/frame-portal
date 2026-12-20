@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "description": "Move live Svelte 5 components between same-origin iframes with state snapshots and drop targets.",
   "license": "MIT",
-  "homepage": "https://gaminghackintosh.github.io/frame-portal/",
+  "homepage": "https://frame-portal.js.org/",
   "bugs": {
     "url": "https://github.com/gaminghackintosh/frame-portal/issues"
   },
