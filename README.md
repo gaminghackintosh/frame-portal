@@ -1,5 +1,5 @@
 <p align="center">
-    <img align="center" src="./static/500px-Svelte_Logo.png" style="width:150px" alt="logo"/>
+    <img align="center" src="./static/150px-Svelte_Logo.png" style="width:150px" alt="logo"/>
 </p>
 
 # frame-portal
