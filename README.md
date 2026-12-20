@@ -155,35 +155,6 @@ While the pointer is over a sibling frame, the card stays clamped to the nearest
 - Custom class instances lose their prototype and methods when cloned; keep transferable state in plain data objects.
 - Both frames must register the same view ID and compatible component props.
 
-## Demo and development
-
-The project includes a two-iframe demo. Start it with:
-
-```sh
-npm install
-npm run dev
-```
-
-Open the local URL printed by Vite, edit the note, and move its top bar between the source and destination frames. Use the placement controls to try `slot` and `drop`.
-
-Useful checks:
-
-```sh
-npm run check
-npm run build
-```
-
-## GitHub Pages deployment
-
-Pushing a commit to `main` runs the GitHub Actions workflow. It checks the
-project, builds the site and library, and publishes only the generated `build/`
-site to the `gh_pages` branch. The first run creates that branch.
-
-After the first successful run, configure **Settings → Pages → Build and
-deployment** to **Deploy from a branch**, then select `gh_pages` and the
-`/ (root)` folder. The site will be available at
-<https://gaminghackintosh.github.io/frame-portal/>.
-
 ## License
 
 [MIT](./LICENSE)
