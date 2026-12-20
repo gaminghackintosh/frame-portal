@@ -6,7 +6,12 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <a class="wordmark" href={resolve("/")}>
-        <img src={asset("web-app-manifest-192x192.png")} alt="" width="32" height="32" />
+        <img
+          src={asset("web-app-manifest-192x192.png")}
+          alt=""
+          width="32"
+          height="32"
+        />
         <span>frame-portal</span>
       </a>
       <p class="footer-tag">Live Svelte 5 components across iframe seams</p>
@@ -16,12 +21,15 @@
       <a href={`${resolve("/docs")}/`}>Docs</a>
       <a href={`${resolve("/api")}/`}>API</a>
       <a href={`${resolve("/playground")}/`}>Playground</a>
-      <a href="https://www.npmjs.com/package/frame-portal" rel="noopener noreferrer">
+      <a
+        href="https://www.npmjs.com/package/frame-portal"
+        rel="noopener noreferrer"
+      >
         npm
       </a>
     </nav>
     <div class="footer-meta">
-      <span class="footer-copy">© 2025 frame-portal · MIT</span>
+      <span class="footer-copy">© 2026 frame-portal · MIT</span>
       <a
         class="footer-github-link"
         href="https://github.com/gaminghackintosh/frame-portal"
