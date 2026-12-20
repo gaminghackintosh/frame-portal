@@ -1,0 +1,27 @@
+export {
+  portal,
+  portalTarget,
+  portalChannel,
+  registerPortalView,
+  portalIsPresent,
+  portalSnapshot,
+  portalStats,
+  resetPortalStats,
+  portalScale,
+  portalFade,
+  portalSlide,
+  validatePortalTransfer,
+  portalDebug,
+  recordTransferTime,
+  getTransferStats,
+  clearTransferStats,
+} from "./ferry.svelte";
+export type {
+  portalView,
+  portalCallbacks,
+  portalPlacement,
+  portalTargetOptions,
+  portalBus,
+  portalAnimationOptions,
+  portalValidationResult,
+} from "./ferry.svelte";
