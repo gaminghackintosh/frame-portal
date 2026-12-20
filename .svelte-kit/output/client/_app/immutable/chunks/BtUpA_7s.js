@@ -1,0 +1,11 @@
+import{D as e,I as t,L as n,M as r,T as i,U as a,V as o,X as s,Y as c,_ as l,k as u,p as d,q as f,s as p,t as m,z as h}from"./DzYVk-gV.js";import{a as g,o as _,t as v}from"./qBt_TpDw.js";import"./BH42aGbX.js";var y=e(`<meta name="robots" content="noindex, nofollow"/>`),b=u(e(`<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "frame-portal",
+        "codeRepository": "https://github.com/gaminghackintosh/frame-portal",
+        "programmingLanguage": ["TypeScript", "Svelte"],
+        "runtimePlatform": "Svelte 5",
+        "license": "https://opensource.org/licenses/MIT"
+      }
+    <\/script><!>`,1)),x=e(`<meta name="description"/> <link rel="canonical"/> <meta property="og:type" content="website"/> <meta property="og:locale" content="en_US"/> <meta property="og:site_name" content="frame-portal"/> <meta property="og:title"/> <meta property="og:description"/> <meta property="og:url"/> <meta property="og:image"/> <meta property="og:image:alt" content="frame-portal application icon"/> <meta property="og:image:width" content="512"/> <meta property="og:image:height" content="512"/> <meta name="twitter:card" content="summary"/> <meta name="twitter:title"/> <meta name="twitter:description"/> <meta name="twitter:image"/> <meta name="twitter:image:alt" content="frame-portal application icon"/> <!> <!>`,1);function S(e,u){s(u,!0);let S=m(u,`noindex`,3,!1),C=m(u,`softwareSourceCode`,3,!1),w=f(()=>v.route.id===`/`?_(`/`):`${_(v.route.id??`/`)}/`),T=f(()=>new URL(r(w),v.url.href).href),E=f(()=>new URL(g(`web-app-manifest-512x512.png`),v.url.href).href);d(`l4c9pv`,e=>{var s=x(),c=o(s),d=a(c,2),f=a(d,8),m=a(f,2),g=a(m,2),_=a(g,2),v=a(_,10),w=a(v,2),D=a(w,2),O=a(D,4),k=e=>{var t=y();i(e,t)};l(O,e=>{S()&&e(k)});var A=a(O,2),j=e=>{var t=b();a(o(t)),i(e,t)};l(A,e=>{C()&&e(j)}),n(()=>{p(c,`content`,u.description),p(d,`href`,r(T)),p(f,`content`,u.title),p(m,`content`,u.description),p(g,`content`,r(T)),p(_,`content`,r(E)),p(v,`content`,u.title),p(w,`content`,u.description),p(D,`content`,r(E))}),t(()=>{h.title=u.title??``}),i(e,s)}),c()}export{S as t};

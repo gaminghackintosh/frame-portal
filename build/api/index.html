@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="frame-portal" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta name="theme-color" content="#1a1a23" />
+
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("frame-portal-theme") || "dark";
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="../_app/immutable/entry/start.TK5IedOi.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/R788qrqa.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/jBkY0SdY.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/TG5lF8XT.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DzYVk-gV.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/qBt_TpDw.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.Cvu9liNV.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/0.C4Jd9O1G.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/3.BOFcbhJF.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BtUpA_7s.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BH42aGbX.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/8YKmAbfi.js" rel="modulepreload">
+		<!--l4c9pv--><meta name="description" content="Reference for the frame-portal Svelte 5 API: portal(), portalTarget(), portalChannel(), registered views, callbacks and helpers."/> <link rel="canonical" href="https://gaminghackintosh.github.io/frame-portal/api/"/> <meta property="og:type" content="website"/> <meta property="og:locale" content="en_US"/> <meta property="og:site_name" content="frame-portal"/> <meta property="og:title" content="API reference — frame-portal"/> <meta property="og:description" content="Reference for the frame-portal Svelte 5 API: portal(), portalTarget(), portalChannel(), registered views, callbacks and helpers."/> <meta property="og:url" content="https://gaminghackintosh.github.io/frame-portal/api/"/> <meta property="og:image" content="https://gaminghackintosh.github.io/frame-portal/web-app-manifest-512x512.png"/> <meta property="og:image:alt" content="frame-portal application icon"/> <meta property="og:image:width" content="512"/> <meta property="og:image:height" content="512"/> <meta name="twitter:card" content="summary"/> <meta name="twitter:title" content="API reference — frame-portal"/> <meta name="twitter:description" content="Reference for the frame-portal Svelte 5 API: portal(), portalTarget(), portalChannel(), registered views, callbacks and helpers."/> <meta name="twitter:image" content="https://gaminghackintosh.github.io/frame-portal/web-app-manifest-512x512.png"/> <meta name="twitter:image:alt" content="frame-portal application icon"/> <!--[-1--><!--]--> <!--[-1--><!--]--><!----><title>API reference — frame-portal</title>
+		<link href="../_app/immutable/assets/0.CpN6hnDu.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/SiteFooter.I3xNuoBH.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/3.BsjX36jI.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[-1--><!--[--><!----> <main class="api svelte-ztmkmn"><header class="topbar svelte-ztmkmn"><a class="wordmark svelte-ztmkmn" href="../"><img src="../web-app-manifest-192x192.png" alt="" width="28" height="28" class="svelte-ztmkmn"/> <span>frame-portal</span></a> <nav class="topnav svelte-ztmkmn" aria-label="Primary"><a href="../#demo" class="svelte-ztmkmn">Demo</a> <a href="../docs/" class="svelte-ztmkmn">Docs</a> <a href="../api/" class="active svelte-ztmkmn">API</a> <a href="../playground/" class="svelte-ztmkmn">Playground</a></nav> <button class="theme-toggle svelte-ztmkmn">Light</button></header> <section class="doc-head svelte-ztmkmn"><p class="kicker svelte-ztmkmn">API Reference</p> <h1 class="svelte-ztmkmn">Complete API</h1> <p class="lede svelte-ztmkmn">Every function, option and type in frame-portal — from core transfer to
+      observability helpers.</p> <nav class="toc svelte-ztmkmn" aria-label="On this page"><!--[--><a href="#install" class="svelte-ztmkmn">Install</a><a href="#register" class="svelte-ztmkmn">registerPortalView</a><a href="#portal" class="svelte-ztmkmn">portal()</a><a href="#target" class="svelte-ztmkmn">portalTarget()</a><a href="#channel" class="svelte-ztmkmn">portalChannel()</a><a href="#helpers" class="svelte-ztmkmn">Helpers</a><a href="#animations" class="svelte-ztmkmn">Animations</a><a href="#validation" class="svelte-ztmkmn">Validation</a><a href="#performance" class="svelte-ztmkmn">Performance</a><a href="#debug" class="svelte-ztmkmn">Debug</a><!--]--></nav></section> <section class="doc-section svelte-ztmkmn" id="install"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">01</span>Install</h2> <p class="svelte-ztmkmn">Zero runtime dependencies. Peer requirement: <strong>Svelte 5.29+</strong>, same-origin sibling iframes, and a browser with <code class="svelte-ztmkmn">BroadcastChannel</code> and <code class="svelte-ztmkmn">structuredClone</code>.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">npm install frame-portal</code></pre></section> <section class="doc-section svelte-ztmkmn" id="register"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">02</span>registerPortalView</h2> <p class="svelte-ztmkmn">Register what a receiving frame mounts for a <code class="svelte-ztmkmn">seam + id</code> pair.
+      Run this script in every participating frame <em>before</em> transfers;
+      set <code class="svelte-ztmkmn">isSource</code> to false in the receiving frame. <code class="svelte-ztmkmn">props</code> maps the snapshot to component props. Returns an unregister function.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">&lt;script lang="ts">
+import { portal, registerPortalView } from 'frame-portal';
+import Notes, { type NoteState } from './Notes.svelte';
+
+type NoteProps = {
+  note: NoteState;
+  update: (change: (note: NoteState) => void) => void;
+};
+
+const isSource = true; // Set to false in the receiving iframe.
+let note = $state&lt;NoteState>({ title: 'Notes', text: '', count: 0 });
+
+registerPortalView&lt;NoteState, NoteProps>(
+  { seam: 'desk', id: 'notes' },
+  Notes,
+  (state) => ({
+    note: state,
+    update: (change) => change(state),
+  }),
+);
+&lt;/script></code></pre></section> <section class="doc-section svelte-ztmkmn" id="portal"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">03</span>portal(options)</h2> <p class="svelte-ztmkmn">Attach this host after the script above — used via <code class="svelte-ztmkmn">{@attach ...}</code>.</p> <table class="svelte-ztmkmn"><thead><tr><th class="svelte-ztmkmn">Option</th><th class="svelte-ztmkmn">Type</th><th class="svelte-ztmkmn">Default</th><th class="svelte-ztmkmn">Description</th></tr></thead><tbody><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">seam</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">string</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Channel name shared by the frames.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">id</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">string</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Registered view and component instance ID.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">state</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">State</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Reactive state to snapshot and hand over.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">present</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">boolean</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">true</code></td><td class="svelte-ztmkmn">Whether this frame initially owns the component.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">disabled</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">boolean</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">false</code></td><td class="svelte-ztmkmn">Prevent starting a gesture from this frame.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">handle</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">string</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">[data-portal-handle]</code></td><td class="svelte-ztmkmn">CSS selector for the drag handle.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">placement</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">'slot' | 'drop'</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">'slot'</code></td><td class="svelte-ztmkmn">On release: return to the host's layout slot, or stay where
+            released.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">onTransfer</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">({ state, gesture }) => void</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Source: receiver accepted the component.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">onReceive</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">({ state, gesture }) => void</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Receiver: mounted the registered view.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">onReturn</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">({ state, gesture }) => void</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Original frame: component returned mid-gesture.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">onFinish</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">({ state, gesture, placed }) => void</code></td><td class="svelte-ztmkmn">—</td><td class="svelte-ztmkmn">Transfer attempt ended; <code class="svelte-ztmkmn">placed</code> = receiver accepted.</td></tr></tbody></table> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">&lt;div
+  {@attach portal({
+    seam: 'desk',
+    id: 'notes',
+    state: note,
+    present: isSource,
+    handle: '[data-portal-handle]',
+    placement: 'slot',
+  })}
+>
+  {#if isSource}
+    &lt;Notes note={note} update={(c) => c(note)} />
+  {/if}
+&lt;/div></code></pre></section> <section class="doc-section svelte-ztmkmn" id="target"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">04</span>portalTarget(options)</h2> <p class="svelte-ztmkmn">Mark any element as a drop zone on a seam. While a compatible component is
+      dragged over it, the element receives <code class="svelte-ztmkmn">data-portal-hover</code> (accepted) or <code class="svelte-ztmkmn">data-portal-hover-rejected</code> (rejected). On drop,
+      the component mounts <strong>inside</strong> the target and can be dragged
+      back out later.</p> <table class="svelte-ztmkmn"><thead><tr><th class="svelte-ztmkmn">Option</th><th class="svelte-ztmkmn">Type</th><th class="svelte-ztmkmn">Description</th></tr></thead><tbody><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">seam</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">string</code></td><td class="svelte-ztmkmn">Channel name shared by the frames.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">id</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">string</code></td><td class="svelte-ztmkmn">Optional — restrict to one view id. Omit to accept any view on the
+            seam.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">accept</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">(state) => boolean</code></td><td class="svelte-ztmkmn">Return <code class="svelte-ztmkmn">false</code> to reject the hovered component.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">onHover</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">(hovering, accepted, state) => void</code></td><td class="svelte-ztmkmn">Called when the component enters/leaves the target.</td></tr><tr><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">onDrop</code></td><td class="svelte-ztmkmn"><code class="svelte-ztmkmn">(state) => void</code></td><td class="svelte-ztmkmn">Called after the component lands inside the target.</td></tr></tbody></table> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">&lt;div class="inbox" {@attach portalTarget({
+  seam: 'desk',
+  id: 'notes',
+  accept: (state) => (state as { count: number }).count &lt; 5,
+  onDrop: (state) => console.log('dropped', state),
+})}>
+  Drop notes here
+&lt;/div>
+
+&lt;style>
+  .inbox[data-portal-hover] { outline: 2px solid var(--accent); }
+  .inbox[data-portal-hover-rejected] { outline: 2px solid var(--reject); }
+&lt;/style></code></pre></section> <section class="doc-section svelte-ztmkmn" id="channel"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">05</span>portalChannel(seam)</h2> <p class="svelte-ztmkmn">A pub/sub bus shared by every frame on the seam — for your own events (<code class="svelte-ztmkmn">note:edited</code>, presence, theme sync). Data must be <code class="svelte-ztmkmn">structuredClone</code>-compatible. <code class="svelte-ztmkmn">"*"</code> receives every
+      event; each <code class="svelte-ztmkmn">on()</code> returns an unsubscribe.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">import { portalChannel } from 'frame-portal';
+
+const bus = portalChannel('desk');
+bus.send('note:edited', { id: 'notes' });
+bus.on('note:edited', (data, from) => console.log('edited in', from));
+bus.on('*', (data, from) => console.log('event from', from, data));</code></pre></section> <section class="doc-section svelte-ztmkmn" id="helpers"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">06</span>Helpers</h2> <p class="svelte-ztmkmn">Inspect local portal state from anywhere — UI badges, guards, analytics.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">import { portalIsPresent, portalSnapshot, portalStats } from 'frame-portal';
+
+portalIsPresent('desk', 'notes');   // true while this frame owns/mounted it
+portalSnapshot&lt;NoteState>('desk', 'notes'); // current local state or undefined
+
+// Bus statistics
+const stats = portalStats('desk');
+console.log('Sent:', stats.sent, 'Received:', stats.received, 'Peers:', stats.peers.size);</code></pre></section> <section class="doc-section svelte-ztmkmn" id="animations"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">07</span>Animations</h2> <p class="svelte-ztmkmn">Web Animations helpers for enter/exit effects around transfers. All take
+      an element, a target value and <code class="svelte-ztmkmn">{ duration, easing }</code> options, and return the <code class="svelte-ztmkmn">Animation</code> so you can await or cancel it.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">import { portalScale, portalFade, portalSlide } from 'frame-portal';
+
+// Animate components during transfer
+portalScale(element, 1.1, { duration: 200 });
+portalFade(element, 0.5, { duration: 300 });
+portalSlide(element, 'right', 20, { duration: 300 });</code></pre></section> <section class="doc-section svelte-ztmkmn" id="validation"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">08</span>Validation</h2> <p class="svelte-ztmkmn">Pre-flight check against the local record: reports whether a gesture could
+      start right now, with a human-readable <code class="svelte-ztmkmn">reason</code> when it can't (no
+      host attached, already dragging, not present, disabled).</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">import { validatePortalTransfer } from 'frame-portal';
+
+const result = validatePortalTransfer('desk', 'notes');
+if (result.valid) {
+  console.log('Transfer can start');
+} else {
+  console.log('Cannot transfer:', result.reason);
+}</code></pre></section> <section class="doc-section svelte-ztmkmn" id="performance"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">09</span>Performance</h2> <p class="svelte-ztmkmn">Cross-frame transfers are timed automatically and reported by <code class="svelte-ztmkmn">getTransferStats</code> as <code class="svelte-ztmkmn">{ average, min, max, count }</code>. You can also record
+      custom durations with <code class="svelte-ztmkmn">recordTransferTime</code> and wipe them with <code class="svelte-ztmkmn">clearTransferStats</code>.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">import { recordTransferTime, getTransferStats } from 'frame-portal';
+
+// Record transfer duration
+recordTransferTime('desk', 'notes', 150); // milliseconds
+
+// Get performance stats
+const stats = getTransferStats('desk', 'notes');
+console.log('Average:', stats?.average, 'ms');
+console.log('Min:', stats?.min, 'ms');
+console.log('Max:', stats?.max, 'ms');</code></pre></section> <section class="doc-section svelte-ztmkmn" id="debug"><h2 class="svelte-ztmkmn"><span class="num svelte-ztmkmn">10</span>Debug</h2> <p class="svelte-ztmkmn"><code class="svelte-ztmkmn">portalDebug</code> logs tagged events to the console, so transfer lifecycles
+      are traceable end to end.</p> <pre class="svelte-ztmkmn"><code class="svelte-ztmkmn">import { portalDebug } from 'frame-portal';
+
+// Log tagged transfer events
+portalDebug('desk', 'notes', 'received', state);
+portalDebug('desk', 'notes', 'finished', { placed: true });</code></pre></section></main> <footer class="site-footer svelte-1pwnm8o"><div class="footer-inner svelte-1pwnm8o"><div class="footer-brand"><a class="wordmark svelte-1pwnm8o" href="../"><img src="../web-app-manifest-192x192.png" alt="" width="32" height="32" class="svelte-1pwnm8o"/> <span>frame-portal</span></a> <p class="footer-tag svelte-1pwnm8o">Live Svelte 5 components across iframe seams</p></div> <nav class="footer-links svelte-1pwnm8o" aria-label="Footer"><a href="../" class="svelte-1pwnm8o">Home</a> <a href="../docs/" class="svelte-1pwnm8o">Docs</a> <a href="../api/" class="svelte-1pwnm8o">API</a> <a href="../playground/" class="svelte-1pwnm8o">Playground</a> <a href="https://www.npmjs.com/package/frame-portal" rel="noopener noreferrer" class="svelte-1pwnm8o">npm</a></nav> <div class="footer-meta svelte-1pwnm8o"><span class="footer-copy svelte-1pwnm8o">© 2025 frame-portal · MIT</span> <a class="footer-github-link svelte-1pwnm8o" href="https://github.com/gaminghackintosh/frame-portal" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository"><svg class="footer-github-logo svelte-1pwnm8o" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.385-1.333-1.755-1.333-1.755-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.24 1.84 1.24 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.335-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.525.117-3.176 0 0 1.008-.322 3.3 1.23.957-.266 1.983-.4 3.003-.405 1.02.005 2.046.14 3.003.405 2.29-1.552 3.297-1.23 3.297-1.23.655 1.65.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.604-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z"></path></svg></a></div></div></footer><!----><!--]--><!--]--><!--]--><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_12keahd = {
+						base: new URL("..", location).pathname.slice(0, -1),
+						version: "1797764184334",
+						assets: "/frame-portal"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../_app/immutable/entry/start.TK5IedOi.js").then(async (kit) => {
+						kit.init(__sveltekit_12keahd);
+						const app = await import("../_app/immutable/entry/app.Cvu9liNV.js");
+						kit.start(app, element, {
+							node_ids: [0, 3],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

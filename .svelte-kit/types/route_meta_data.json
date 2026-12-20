@@ -1,0 +1,24 @@
+{
+	"/": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.ts"
+	],
+	"/api": [
+		"src/routes/+layout.ts"
+	],
+	"/docs": [
+		"src/routes/+layout.ts"
+	],
+	"/frame": [
+		"src/routes/+layout.ts"
+	],
+	"/playground": [
+		"src/routes/+layout.ts"
+	],
+	"/robots.txt": [
+		"src/routes/robots.txt/+server.ts"
+	],
+	"/sitemap.xml": [
+		"src/routes/sitemap.xml/+server.ts"
+	]
+}

@@ -1,0 +1,12 @@
+import { mt as resolve, pt as asset } from "./internal.js";
+import { s as attr } from "./server2.js";
+import "./paths.js";
+// src/routes/_components/SiteFooter.svelte
+function SiteFooter($$renderer, $$props) {
+	$$renderer.component(($$renderer) => {
+		$$renderer.push(`<footer class="site-footer svelte-1pwnm8o"><div class="footer-inner svelte-1pwnm8o"><div class="footer-brand"><a class="wordmark svelte-1pwnm8o"${attr("href", resolve("/"))}><img${attr("src", asset("web-app-manifest-192x192.png"))} alt="" width="32" height="32" class="svelte-1pwnm8o"/> <span>frame-portal</span></a> <p class="footer-tag svelte-1pwnm8o">Live Svelte 5 components across iframe seams</p></div> <nav class="footer-links svelte-1pwnm8o" aria-label="Footer"><a${attr("href", resolve("/"))} class="svelte-1pwnm8o">Home</a> <a${attr("href", `${resolve("/docs")}/`)} class="svelte-1pwnm8o">Docs</a> <a${attr("href", `${resolve("/api")}/`)} class="svelte-1pwnm8o">API</a> <a${attr("href", `${resolve("/playground")}/`)} class="svelte-1pwnm8o">Playground</a> <a href="https://www.npmjs.com/package/frame-portal" rel="noopener noreferrer" class="svelte-1pwnm8o">npm</a></nav> <div class="footer-meta svelte-1pwnm8o"><span class="footer-copy svelte-1pwnm8o">© 2025 frame-portal · MIT</span> <a class="footer-github-link svelte-1pwnm8o" href="https://github.com/gaminghackintosh/frame-portal" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository"><svg class="footer-github-logo svelte-1pwnm8o" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.385-1.333-1.755-1.333-1.755-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.24 1.84 1.24 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.335-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.525.117-3.176 0 0 1.008-.322 3.3 1.23.957-.266 1.983-.4 3.003-.405 1.02.005 2.046.14 3.003.405 2.29-1.552 3.297-1.23 3.297-1.23.655 1.65.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.604-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z"></path></svg></a></div></div></footer>`);
+	});
+}
+export { SiteFooter as t };
+
+//# sourceMappingURL=SiteFooter.js.map

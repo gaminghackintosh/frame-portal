@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gaminghackintosh.github.io/frame-portal/sitemap.xml
