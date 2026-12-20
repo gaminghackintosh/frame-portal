@@ -1,6 +1,8 @@
-# frame-portal
+<p align="center">
+    <img align="center" src="./static/500px-Svelte_Logo.png" style="width:150px" alt="logo"/>
+</p>
 
-![frame-portal logo](https://raw.githubusercontent.com/gaminghackintosh/frame-portal/main/static/500px-Svelte_Logo.png)
+# frame-portal
 
 Move a live Svelte 5 component across same-origin iframe seams.
 
