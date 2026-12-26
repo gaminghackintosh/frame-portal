@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" href="./favicon-96x96.png" sizes="96x96" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="frame-portal" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="theme-color" content="#1a1a23" />
+
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("frame-portal-theme") || "dark";
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./_app/immutable/entry/start.Db13nNMQ.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/R788qrqa.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/UcA-QfxC.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CPs5FGz0.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DzYVk-gV.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/YLgf80DN.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.D0Xn6-Sg.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.Cw3_d9YY.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.BbsjM-Uk.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/ChfjFbdD.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/I7RVjjN5.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/r2Os97pN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C3Tfwbuf.js" rel="modulepreload">
+		<!--l4c9pv--><meta name="description" content="Move live Svelte 5 components between same-origin iframes with state snapshots, drag-and-drop targets and BroadcastChannel messaging."/> <link rel="canonical" href="https://frame-portal.js.org/"/> <meta property="og:type" content="website"/> <meta property="og:locale" content="en_US"/> <meta property="og:site_name" content="frame-portal"/> <meta property="og:title" content="frame-portal — move Svelte components across iframes"/> <meta property="og:description" content="Move live Svelte 5 components between same-origin iframes with state snapshots, drag-and-drop targets and BroadcastChannel messaging."/> <meta property="og:url" content="https://frame-portal.js.org/"/> <meta property="og:image" content="https://frame-portal.js.org/web-app-manifest-512x512.png"/> <meta property="og:image:alt" content="frame-portal application icon"/> <meta property="og:image:width" content="512"/> <meta property="og:image:height" content="512"/> <meta name="twitter:card" content="summary"/> <meta name="twitter:title" content="frame-portal — move Svelte components across iframes"/> <meta name="twitter:description" content="Move live Svelte 5 components between same-origin iframes with state snapshots, drag-and-drop targets and BroadcastChannel messaging."/> <meta name="twitter:image" content="https://frame-portal.js.org/web-app-manifest-512x512.png"/> <meta name="twitter:image:alt" content="frame-portal application icon"/> <!--[-1--><!--]--> <!--[0--><script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "frame-portal",
+        "codeRepository": "https://github.com/gaminghackintosh/frame-portal",
+        "programmingLanguage": ["TypeScript", "Svelte"],
+        "runtimePlatform": "Svelte 5",
+        "license": "https://opensource.org/licenses/MIT"
+      }
+    </script><!----><!--]--><!----><title>frame-portal — move Svelte components across iframes</title>
+		<link href="./_app/immutable/assets/0.DRAkjNUL.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/SiteFooter.CSMvq9Gt.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/2.Cejag092.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[-1--><!--[--><!----> <main class="svelte-1uha8ag"><header class="topbar svelte-1uha8ag"><a class="wordmark svelte-1uha8ag" href="./"><img src="./web-app-manifest-192x192.png" alt="logotype" width="28" height="28" class="svelte-1uha8ag"/> <span class="svelte-1uha8ag">frame-portal</span></a> <nav class="topnav svelte-1uha8ag" aria-label="Primary"><a href="./#demo" class="svelte-1uha8ag">Demo</a> <a href="./docs/" class="svelte-1uha8ag">Docs</a> <a href="./api/" class="svelte-1uha8ag">API</a> <a href="./playground/" class="svelte-1uha8ag">Playground</a></nav> <button class="theme-toggle svelte-1uha8ag">Dark</button></header> <section class="hero svelte-1uha8ag"><div class="hero-copy svelte-1uha8ag"><p class="eyebrow svelte-1uha8ag">Svelte 5 · same-origin iframes</p> <h1 class="svelte-1uha8ag">Components that<br class="svelte-1uha8ag"/><span class="serif svelte-1uha8ag">cross the seam.</span></h1> <p class="intro svelte-1uha8ag">portal hands a live component from one iframe to another during a single
+        pointer gesture. The receiving frame mounts its own copy with a
+        structured-clone snapshot of your state — the DOM never travels.</p> <div class="hero-actions svelte-1uha8ag"><a class="btn primary svelte-1uha8ag" href="#demo">Try the demo</a> <a class="btn ghost svelte-1uha8ag" href="#quickstart">Quickstart</a></div> <div class="install-hint svelte-1uha8ag" aria-label="Install frame-portal"><span class="install-label svelte-1uha8ag">Install with npm</span> <span class="install-command svelte-1uha8ag">npm i frame-portal</span> <span class="install-note svelte-1uha8ag">Zero dependencies</span></div></div> <div class="seam-visual svelte-1uha8ag" aria-hidden="true"><div class="sv-panel svelte-1uha8ag"><span class="sv-tag svelte-1uha8ag">frame A</span></div> <div class="sv-seam svelte-1uha8ag"></div> <div class="sv-panel svelte-1uha8ag"><span class="sv-tag svelte-1uha8ag">frame B</span></div> <div class="sv-card svelte-1uha8ag"></div></div></section> <section class="demo svelte-1uha8ag" id="demo"><div class="section-head svelte-1uha8ag"><p class="kicker svelte-1uha8ag">01 · Live demo</p> <h2 class="svelte-1uha8ag">Two frames, one note</h2></div> <div class="mode svelte-1uha8ag" aria-label="Drop placement"><span class="svelte-1uha8ag">After drop:</span> <!--[--><a href="./?placement=slot" aria-current="page" class="svelte-1uha8ag">Dock to center</a><a href="./?placement=drop" class="svelte-1uha8ag">Stay where dropped</a><!--]--></div> <div class="frames svelte-1uha8ag" aria-label="Two same-origin demo frames"><!--[--><article class="svelte-1uha8ag"><h3 class="svelte-1uha8ag">Source frame</h3> <iframe title="left frame" src="./frame/?side=left&amp;placement=slot" class="svelte-1uha8ag"></iframe></article><article class="svelte-1uha8ag"><h3 class="svelte-1uha8ag">Destination frame</h3> <iframe title="right frame" src="./frame/?side=right&amp;placement=slot" class="svelte-1uha8ag"></iframe></article><!--]--></div> <p class="hint svelte-1uha8ag">Grab the note's top bar and move it between the frames. Try the <strong class="svelte-1uha8ag">dock</strong> (rejects at 5 taps) and the <strong class="svelte-1uha8ag">vault</strong> (accepts only at 2+ taps) — hover shows accept/reject live. Hit <strong class="svelte-1uha8ag">Ping peer</strong> for the event bus, <strong class="svelte-1uha8ag">Scale / Fade / Slide</strong> for the animation helpers, and watch the <code class="svelte-1uha8ag">portalIsPresent</code>, bus and transfer-time chips update as you
+      work.</p></section> <section class="features svelte-1uha8ag" id="features"><div class="section-head svelte-1uha8ag"><p class="kicker svelte-1uha8ag">02 · Capabilities</p> <h2 class="svelte-1uha8ag">More than drag &amp; drop</h2></div> <div class="feature-grid svelte-1uha8ag"><!--[--><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">01</p> <h3 class="svelte-1uha8ag">Live transfer</h3> <p class="svelte-1uha8ag">During one pointer gesture the component unmounts in one frame and mounts in another — no reload, no postMessage plumbing.</p> <code class="svelte-1uha8ag">{@attach portal({ seam, id, state })}</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">02</p> <h3 class="svelte-1uha8ag">State snapshots</h3> <p class="svelte-1uha8ag">Only your $state crosses the boundary, as a structuredClone snapshot. The receiving frame mounts its own copy of the component.</p> <code class="svelte-1uha8ag">snapshot: structuredClone($state.snapshot(state))</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">03</p> <h3 class="svelte-1uha8ag">Ping-pong returns</h3> <p class="svelte-1uha8ag">Drag back before release and the component returns mid-gesture; edits made on the way merge into your state.</p> <code class="svelte-1uha8ag">onReturn · onFinish({ placed })</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">04</p> <h3 class="svelte-1uha8ag">Drop targets</h3> <p class="svelte-1uha8ag">Mark zones with portalTarget: hover highlighting, accept(state) validation, and the component lands inside the zone.</p> <code class="svelte-1uha8ag">{@attach portalTarget({ seam, accept })}</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">05</p> <h3 class="svelte-1uha8ag">Event bus</h3> <p class="svelte-1uha8ag">portalChannel(seam) is a pub/sub channel shared by every frame — presence, edits, custom payloads, wildcard listeners.</p> <code class="svelte-1uha8ag">bus.send('note:edited', data)</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">06</p> <h3 class="svelte-1uha8ag">Drop animation</h3> <p class="svelte-1uha8ag">A clone of the card flies from the release point to its final slot (~220 ms) while the real component appears.</p> <code class="svelte-1uha8ag">animateDrop() — Web Animations API</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">07</p> <h3 class="svelte-1uha8ag">Performance metrics</h3> <p class="svelte-1uha8ag">Every cross-frame transfer is timed automatically. getTransferStats reports average, min, max and sample count per view.</p> <code class="svelte-1uha8ag">getTransferStats('desk', 'notes')</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">08</p> <h3 class="svelte-1uha8ag">Bus statistics</h3> <p class="svelte-1uha8ag">portalStats(seam) counts sent/received messages and records peer frame IDs seen on the channel.</p> <code class="svelte-1uha8ag">portalStats('desk') → { sent, received, peers }</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">09</p> <h3 class="svelte-1uha8ag">Animation helpers</h3> <p class="svelte-1uha8ag">portalScale, portalFade and portalSlide run Web Animations on any element — handy for enter/exit effects around transfers.</p> <code class="svelte-1uha8ag">portalScale(el, 1.1, { duration: 200 })</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">10</p> <h3 class="svelte-1uha8ag">Pre-flight validation</h3> <p class="svelte-1uha8ag">validatePortalTransfer checks the local record before you start a gesture — catches missing hosts, disabled portal() and double-drags.</p> <code class="svelte-1uha8ag">validatePortalTransfer('desk', 'notes')</code></article><article class="feature svelte-1uha8ag"><p class="feature-num svelte-1uha8ag">11</p> <h3 class="svelte-1uha8ag">Debug logging</h3> <p class="svelte-1uha8ag">portalDebug(seam, id, event, data) writes tagged console lines, so transfer lifecycles are traceable end to end.</p> <code class="svelte-1uha8ag">portalDebug('desk', 'notes', 'received')</code></article><!--]--></div></section> <section class="protocol svelte-1uha8ag" id="how"><div class="section-head svelte-1uha8ag"><p class="kicker svelte-1uha8ag">03 · Under the hood</p> <h2 class="svelte-1uha8ag">The transfer protocol</h2></div> <ol class="steps svelte-1uha8ag"><!--[--><li class="svelte-1uha8ag"><span class="step-num svelte-1uha8ag">1</span> <p class="svelte-1uha8ag">pointerdown on the handle — gesture id, offset and size are captured</p></li><li class="svelte-1uha8ag"><span class="step-num svelte-1uha8ag">2</span> <p class="svelte-1uha8ag">pointer crosses the iframe edge — a transfer message with a state snapshot goes over BroadcastChannel</p></li><li class="svelte-1uha8ag"><span class="step-num svelte-1uha8ag">3</span> <p class="svelte-1uha8ag">the receiving frame mounts its registered view and confirms with accepted</p></li><li class="svelte-1uha8ag"><span class="step-num svelte-1uha8ag">4</span> <p class="svelte-1uha8ag">release decides: drop into a slot, a target zone, or bounce back home</p></li><!--]--></ol></section> <section class="quickstart svelte-1uha8ag" id="quickstart"><div class="section-head svelte-1uha8ag"><p class="kicker svelte-1uha8ag">04 · Quickstart</p> <h2 class="svelte-1uha8ag">Up and running</h2></div> <pre class="svelte-1uha8ag"><code class="svelte-1uha8ag">npm i frame-portal
+
+// in EVERY participating iframe, before transfers can arrive
+registerPortalView({ seam: 'desk', id: 'notes' }, Notes, (state) => ({
+  note: state,
+  update: (change) => change(state)
+}));
+
+// host element — present: true in the owner frame only
+&lt;div {@attach portal({ seam: 'desk', id: 'notes', state: note, present: isSource })}>
+  {#if isSource}&lt;Notes note={note} update={(c) => c(note)} />{/if}
+&lt;/div></code></pre></section> <section class="limits svelte-1uha8ag"><p class="kicker svelte-1uha8ag">Good to know</p> <ul class="svelte-1uha8ag"><!--[--><li class="svelte-1uha8ag">Same-origin sibling iframes on one page</li><li class="svelte-1uha8ag">State must survive structuredClone</li><li class="svelte-1uha8ag">Both frames register the same { seam, id }</li><li class="svelte-1uha8ag">Two frames per gesture — drop, then pick up again</li><li class="svelte-1uha8ag">Svelte 5.29+</li><!--]--></ul></section></main> <footer class="site-footer svelte-1pwnm8o"><div class="footer-inner svelte-1pwnm8o"><div class="footer-brand svelte-1pwnm8o"><a class="wordmark svelte-1pwnm8o" href="./"><img src="./web-app-manifest-192x192.png" alt="" width="32" height="32" class="svelte-1pwnm8o"/> <span>frame-portal</span></a> <p class="footer-tag svelte-1pwnm8o">Live Svelte 5 components across iframe seams</p></div> <nav class="footer-links svelte-1pwnm8o" aria-label="Footer"><a href="./" class="svelte-1pwnm8o">Home</a> <a href="./docs/" class="svelte-1pwnm8o">Docs</a> <a href="./api/" class="svelte-1pwnm8o">API</a> <a href="./playground/" class="svelte-1pwnm8o">Playground</a> <a href="https://www.npmjs.com/package/frame-portal" rel="noopener noreferrer" class="svelte-1pwnm8o">npm</a></nav> <div class="footer-meta svelte-1pwnm8o"><span class="footer-copy svelte-1pwnm8o">© 2026 marivessence · MIT</span> <a class="footer-github-link svelte-1pwnm8o" href="https://github.com/gaminghackintosh/frame-portal" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository"><svg class="footer-github-logo svelte-1pwnm8o" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.112.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.385-1.333-1.755-1.333-1.755-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.24 1.84 1.24 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.335-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.536-1.525.117-3.176 0 0 1.008-.322 3.3 1.23.957-.266 1.983-.4 3.003-.405 1.02.005 2.046.14 3.003.405 2.29-1.552 3.297-1.23 3.297-1.23.655 1.65.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.604-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z"></path></svg></a></div></div></footer><!----><!--]--><!--]--><!--]--><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_gyc7by = {
+						base: new URL(".", location).pathname.slice(0, -1),
+						version: "1798268655868"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("./_app/immutable/entry/start.Db13nNMQ.js").then(async (kit) => {
+						kit.init(__sveltekit_gyc7by);
+						const app = await import("./_app/immutable/entry/app.D0Xn6-Sg.js");
+						kit.start(app, element, {
+							node_ids: [0, 2],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
