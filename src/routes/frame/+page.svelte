@@ -183,122 +183,122 @@
         transparent 50.2%
       ),
       var(--frame-bg);
-  }
 
-  .seam-label {
-    position: absolute;
-    top: 12px;
-    left: 14px;
-    margin: 0;
-    color: var(--frame-label);
-    font-size: 0.64rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-  }
+    .seam-label {
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      margin: 0;
+      color: var(--frame-label);
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
 
-  .stage {
-    position: relative;
-    display: grid;
-    place-items: center;
-    min-height: 260px;
-    min-width: 290px;
-  }
+    .stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 260px;
+      min-width: 290px;
 
-  .card {
-    position: relative;
-    z-index: 1;
-    transition: transform 0.3s ease;
-  }
+      .card {
+        position: relative;
+        z-index: 1;
+        transition: transform 0.3s ease;
+      }
 
-  .empty {
-    position: absolute;
-    margin: 0;
-    padding: 18px 22px;
-    border: 1px dashed var(--empty-line);
-    border-radius: 8px;
-    color: var(--empty-ink);
-    font-size: 0.82rem;
-    pointer-events: none;
-  }
+      .empty {
+        position: absolute;
+        margin: 0;
+        padding: 18px 22px;
+        border: 1px dashed var(--empty-line);
+        border-radius: 8px;
+        color: var(--empty-ink);
+        font-size: 0.82rem;
+        pointer-events: none;
+      }
 
-  .dock {
-    position: absolute;
-    left: 50%;
-    bottom: 40px;
-    transform: translateX(-50%);
-    padding: 10px 16px;
-    border: 1px dashed var(--empty-line);
-    border-radius: 8px;
-    color: var(--empty-ink);
-    font-size: 0.72rem;
-    transition:
-      border-color 0.15s,
-      background 0.15s;
-  }
+      .dock {
+        position: absolute;
+        left: 50%;
+        bottom: 40px;
+        transform: translateX(-50%);
+        padding: 10px 16px;
+        border: 1px dashed var(--empty-line);
+        border-radius: 8px;
+        color: var(--empty-ink);
+        font-size: 0.72rem;
+        transition:
+          border-color 0.15s,
+          background 0.15s;
 
-  .dock:global([data-portal-hover]) {
-    border-color: var(--accent);
-    border-style: solid;
-    background: var(--dock-hover-bg);
-    color: var(--accent-ink);
-  }
+        &:global([data-portal-hover]) {
+          border-color: var(--accent);
+          border-style: solid;
+          background: var(--dock-hover-bg);
+          color: var(--accent-ink);
+        }
 
-  .dock:global([data-portal-hover-rejected]) {
-    border-color: var(--reject);
-    background: var(--reject-bg);
-    color: var(--reject-ink);
-  }
+        &:global([data-portal-hover-rejected]) {
+          border-color: var(--reject);
+          background: var(--reject-bg);
+          color: var(--reject-ink);
+        }
+      }
+    }
 
-  .console {
-    position: absolute;
-    bottom: 12px;
-    left: 12px;
-    right: 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
+    .console {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
 
-  .ping {
-    padding: 6px 12px;
-    border: 1px solid var(--line);
-    border-radius: 6px;
-    background: var(--panel);
-    color: var(--accent-ink);
-    cursor: pointer;
-    font: inherit;
-    font-size: 0.72rem;
-    font-weight: 600;
-  }
+      .ping {
+        padding: 6px 12px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--panel);
+        color: var(--accent-ink);
+        cursor: pointer;
+        font: inherit;
+        font-size: 0.72rem;
+        font-weight: 600;
 
-  .ping:hover {
-    border-color: var(--accent-line);
-  }
+        &:hover {
+          border-color: var(--accent-line);
+        }
+      }
 
-  .chip {
-    padding: 4px 10px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--panel);
-    color: var(--faint);
-    font-size: 0.68rem;
-    font-weight: 600;
-    white-space: nowrap;
-  }
+      .chip {
+        padding: 4px 10px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--panel);
+        color: var(--faint);
+        font-size: 0.68rem;
+        font-weight: 600;
+        white-space: nowrap;
 
-  .chip.on {
-    border-color: var(--accent-line);
-    color: var(--accent-ink);
-  }
+        &.on {
+          border-color: var(--accent-line);
+          color: var(--accent-ink);
+        }
+      }
+    }
 
-  .status {
-    position: absolute;
-    bottom: 8px;
-    right: 12px;
-    margin: 0;
-    color: var(--status);
-    font-size: 0.68rem;
-    min-height: 1em;
+    .status {
+      position: absolute;
+      bottom: 0;
+      right: 12px;
+      margin: 0;
+      color: var(--status);
+      font-size: 0.68rem;
+      min-height: 1em;
+    }
   }
 </style>

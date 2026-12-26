@@ -89,16 +89,15 @@ body {
     "Segoe UI",
     sans-serif;
   -webkit-font-smoothing: antialiased;
+
+  &::before {
+    display: none;
+  }
 }
 
 :root {
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-serif: "Instrument Serif", Georgia, serif;
-}
-
-/* No grid overlay */
-body::before {
-  display: none;
 }
 
 main,

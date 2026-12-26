@@ -29,7 +29,7 @@
       </a>
     </nav>
     <div class="footer-meta">
-      <span class="footer-copy">© 2026 frame-portal · MIT</span>
+      <span class="footer-copy">© 2026 marivessence · MIT</span>
       <a
         class="footer-github-link"
         href="https://github.com/gaminghackintosh/frame-portal"
@@ -60,77 +60,147 @@
   }
 
   .footer-inner {
-    width: min(1120px, calc(100% - 40px));
-    margin: 0 auto;
-    padding: 40px 0 72px;
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
     align-items: center;
-    justify-content: space-between;
     gap: 24px;
-    flex-wrap: wrap;
+    width: 100%;
+    padding: 32px 0 48px;
+
+    .footer-brand {
+      .wordmark {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: inherit;
+        font-size: 1.15rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+
+        img {
+          display: block;
+          border-radius: 6px;
+        }
+      }
+
+      .footer-tag {
+        margin: 6px 0 0;
+        color: var(--faint);
+        font-size: 0.85rem;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 20px;
+
+      a {
+        padding: 8px 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+          color: var(--accent-ink);
+        }
+      }
+    }
+
+    .footer-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      .footer-copy {
+        margin: 0;
+        color: var(--faint);
+        font-size: 0.82rem;
+      }
+
+      .footer-github-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 6px;
+        color: var(--muted);
+
+        &:hover {
+          color: var(--accent-ink);
+        }
+
+        .footer-github-logo {
+          display: block;
+          width: 20px;
+          height: 20px;
+          fill: currentColor;
+        }
+      }
+    }
   }
 
-  .wordmark {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: inherit;
-    font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    text-decoration: none;
+  @media (max-width: 800px) {
+    .footer-inner {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 16px 24px;
+
+      .footer-brand {
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .footer-links {
+        grid-column: 1 / -1;
+        grid-row: 2;
+      }
+
+      .footer-meta {
+        grid-column: 2;
+        grid-row: 1;
+      }
+    }
   }
 
-  .wordmark img {
-    display: block;
-    border-radius: 6px;
-  }
+  @media (max-width: 560px) {
+    .site-footer {
+      width: calc(100% - 32px);
 
-  .footer-tag {
-    margin: 6px 0 0;
-    color: var(--faint);
-    font-size: 0.85rem;
-  }
+      .footer-inner {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 20px;
+        padding: 28px 0 36px;
+        text-align: center;
 
-  .footer-links {
-    display: flex;
-    gap: 24px;
-  }
+        .footer-brand,
+        .footer-links,
+        .footer-meta {
+          grid-column: auto;
+          grid-row: auto;
+        }
 
-  .footer-links a {
-    color: var(--muted);
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-decoration: none;
-  }
+        .footer-brand .footer-tag {
+          max-width: 32ch;
+          line-height: 1.5;
+        }
 
-  .footer-links a:hover,
-  .footer-github-link:hover {
-    color: var(--accent-ink);
-  }
+        .footer-links {
+          gap: 4px 20px;
 
-  .footer-meta {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-  }
+          a {
+            font-size: small;
+          }
+        }
 
-  .footer-copy {
-    margin: 0;
-    color: var(--faint);
-    font-size: 0.82rem;
-  }
-
-  .footer-github-link {
-    display: inline-flex;
-    align-items: center;
-    color: var(--muted);
-  }
-
-  .footer-github-logo {
-    display: block;
-    width: 20px;
-    height: 20px;
-    fill: currentColor;
+        .footer-meta {
+          justify-content: center;
+        }
+      }
+    }
   }
 </style>

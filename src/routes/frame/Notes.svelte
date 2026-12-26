@@ -55,77 +55,77 @@
     border-radius: 12px;
     background: var(--note-bg);
     box-shadow: 0 12px 32px rgb(23 33 38 / 12%);
-  }
 
-  .handle {
-    display: flex;
-    height: 36px;
-    align-items: center;
-    gap: 6px;
-    padding: 0 12px;
-    border-bottom: 1px solid var(--note-handle-line);
-    background: var(--note-handle-bg);
-    cursor: grab;
-    user-select: none;
-  }
+    .handle {
+      display: flex;
+      height: 36px;
+      align-items: center;
+      gap: 6px;
+      padding: 0 12px;
+      border-bottom: 1px solid var(--note-handle-line);
+      background: var(--note-handle-bg);
+      cursor: grab;
+      user-select: none;
 
-  .handle:active {
-    cursor: grabbing;
-  }
+      &:active {
+        cursor: grabbing;
+      }
 
-  .dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--note-dot);
-  }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--note-dot);
+      }
 
-  .label {
-    margin-left: 6px;
-    color: var(--note-label);
-    font-size: 0.72rem;
-    font-weight: 650;
-  }
+      .label {
+        margin-left: 6px;
+        color: var(--note-label);
+        font-size: 0.72rem;
+        font-weight: 650;
+      }
+    }
 
-  .content {
-    display: grid;
-    gap: 12px;
-    padding: 15px;
-  }
+    .content {
+      display: grid;
+      gap: 12px;
+      padding: 15px;
 
-  label {
-    display: grid;
-    gap: 5px;
-    color: var(--note-label);
-    font-size: 0.72rem;
-    font-weight: 650;
-  }
+      label {
+        display: grid;
+        gap: 5px;
+        color: var(--note-label);
+        font-size: 0.72rem;
+        font-weight: 650;
+      }
 
-  input,
-  textarea {
-    width: 100%;
-    padding: 7px 8px;
-    border: 1px solid var(--note-input-line);
-    border-radius: 6px;
-    background: var(--input-bg);
-    color: var(--note-input-ink);
-    font: inherit;
-    font-size: 0.82rem;
-  }
+      input,
+      textarea {
+        width: 100%;
+        padding: 7px 8px;
+        border: 1px solid var(--note-input-line);
+        border-radius: 6px;
+        background: var(--input-bg);
+        color: var(--note-input-ink);
+        font: inherit;
+        font-size: 0.82rem;
+      }
 
-  textarea {
-    resize: vertical;
-  }
+      textarea {
+        resize: vertical;
+      }
 
-  button {
-    justify-self: start;
-    padding: 7px 10px;
-    border: 0;
-    border-radius: 6px;
-    background: var(--accent-soft);
-    color: var(--accent-ink);
-    cursor: pointer;
-    font: inherit;
-    font-size: 0.76rem;
+      button {
+        justify-self: start;
+        padding: 7px 10px;
+        border: 0;
+        border-radius: 6px;
+        background: var(--accent-soft);
+        color: var(--accent-ink);
+        cursor: pointer;
+        font: inherit;
+        font-size: 0.76rem;
+      }
+    }
   }
 </style>
